@@ -50,7 +50,7 @@ o	First, load the netlist. You can browse for the file and select “Top cell : 
 
 o	An MMMC browser Pops Up.
 
-<img width="819" height="670" alt="image" src="https://github.com/user-attachments/assets/a40088b2-43dd-4250-b4ff-35ef4e00b9d2" />
+<img width="2564" height="1600" alt="1" src="https://github.com/user-attachments/assets/05a9c2b7-c440-4690-9975-c07c3355a121" />
 
 The order of adding the MMMC Objects is as follows. 
 
@@ -69,30 +69,45 @@ In order to add any of the objects, make a right click on the corresponding labe
 Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • add slow.lib with a label Slow or any identifier of your own.
+<img width="2564" height="1600" alt="2" src="https://github.com/user-attachments/assets/022a4c96-7591-4b65-8889-eedb19246638" />
 
 ### Fig.1 Add slow Library set
 
 • add fast.lib with a label Fast or any identifier of your own.
 
+<img width="2564" height="1600" alt="3" src="https://github.com/user-attachments/assets/e24e096d-307c-4b43-b5e0-dceba3953be6" />
+
 ### Fig.2 Add fast Library set
 
 • Adding RC Corners can also be done in a similar process. The temperature value can be found under the corresponding liberty file. Also, cap table and RC Tech files can be added from Foundry where available.
+
+<img width="2576" height="1600" alt="4" src="https://github.com/user-attachments/assets/fee619aa-c594-4cb9-8d5c-9f531bd623e6" />
 
 ### Fig.3 Add RC corner
 
 • Delay Corners are formed by combining Library Sets with RC Corners.
 
+<img width="2564" height="1600" alt="5" src="https://github.com/user-attachments/assets/47fca2b4-199e-420f-b4e4-6642c8528a58" />
+
+<img width="2564" height="1600" alt="6" src="https://github.com/user-attachments/assets/687a119a-eadb-4fc4-a945-43d124645ae2" />
+
 ### Fig.4 Add Delay corner Max_delay & Min_delay
 
 • Similarly, SDC can be read under the MMMC Object of “Constraints”.
 
+<img width="2564" height="1600" alt="7" src="https://github.com/user-attachments/assets/96c14a3a-9f95-4176-97ce-8bd3d724d5b1" />
+
 ### Fig.5 SDC Constraint file
 
 • Analysis Views are formed from combinations of SDC and Delay Corner.
+<img width="2560" height="1600" alt="9" src="https://github.com/user-attachments/assets/822ab7f8-3501-4b99-979f-d269aa83e7b7" />
+<img width="2564" height="1600" alt="8" src="https://github.com/user-attachments/assets/3e6e8ab4-d32d-4f86-ab44-645809f84181" />
+
 
 ### Fig.6 Add Analysis View Worstcase & Bestcase
 
-• Once “Best” and “Worst” Analysis views are created, assign them to Setup and Hold.
+• Once “Best” and “Worst” Analysis views are crea
+
 
 ### Fig.7 Add Setup Analysis View & Hold Analysis View
 
