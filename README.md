@@ -107,7 +107,9 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 ### Fig.6 Add Analysis View Worstcase & Bestcase
 
 • Once “Best” and “Worst” Analysis views are crea
+<img width="2556" height="1600" alt="10" src="https://github.com/user-attachments/assets/b7712669-343c-4aa5-8699-e3c63b0bb8b7" />
 
+<img width="2560" height="1596" alt="11" src="https://github.com/user-attachments/assets/93cf2a2a-3e42-4878-9933-d10798707414" />
 
 ### Fig.7 Add Setup Analysis View & Hold Analysis View
 
@@ -117,11 +119,12 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • After saving the script, go back to Import Design window and Click “OK” to load your design.
 
-<img width="829" height="504" alt="image" src="https://github.com/user-attachments/assets/2ea41359-4fb2-4251-aaca-1dfe54f40769" />
 
 In the Import Design window click the save option to save the Default.globals file
 
 • A rectangular or square box appears in your GUI if and only if all the inputs are read properly.
+
+<img width="2560" height="1596" alt="12" src="https://github.com/user-attachments/assets/7d378433-c414-4f87-972b-d6a19b414943" />
 
 ### Fig.8 Core area
 • The internal area of the box is called “Core Area”. 
@@ -129,6 +132,7 @@ In the Import Design window click the save option to save the Default.globals fi
 • The horizontal lines running along the width of Core are “Standard Cell Rows”. Every alternate of them are marked indicating alternate VDD and VSS rows. 
 
 • This setup is called “Flipped Standard Cell Rows”.
+
 
 #### → Floorplan 
 
@@ -141,6 +145,8 @@ Steps under Floorplan :
 3. Channel Spacing between Core Boundary to IO Boundary
    
 • Select Floorplan → Specify Floorplan to modify/add concerned values to the above Factors. On adding/modifying the concerned values, the core area is also modified.
+
+<img width="2560" height="1596" alt="13" src="https://github.com/user-attachments/assets/3dc105a9-2b48-4973-83d9-6e33df9e2efb" />
 
 ### Fig.9 Specify Floorplan 
 
@@ -189,6 +195,8 @@ Moreover, the cells that would be placed inside the core area are expected to ha
 
 • After the Special Route is complete, all the Standard Cell Rows turn to the Color coded for Metal 1 
 
+<img width="2560" height="1600" alt="14" src="https://github.com/user-attachments/assets/34651107-743d-4fe4-b278-1eec70042529" />
+
 ### Fig. 10 Power plan 
 
 The complete Power Planning process makes sure Every Standard Cell receives enough power to operate smoothly.
@@ -200,6 +208,8 @@ The complete Power Planning process makes sure Every Standard Cell receives enou
 2. Select Place → Place Standard Cell → Run Full Placement → Mode → Enable ‘Place I/O Pins’ → OK → OK .
    
 • All the Standard Cells and Pins are placed as per the communication between them, i.e., Two communicating Cells are placed as close as possible so that shorter Net lengths can be used for connections as Shorter Net Lengths enable Better Timing Results.
+
+<img width="2560" height="1594" alt="15" src="https://github.com/user-attachments/assets/024699fa-172e-4458-afa2-9992fc3e46c7" />
 
 ### Fig. 11 Placement of standard Cells 
 
